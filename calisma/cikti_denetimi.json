@@ -1,0 +1,29 @@
+{
+  "sonuc": "GECTI",
+  "satir_sayisi": 58,
+  "beklenen_satir_sayisi": 58,
+  "toplam_azami_maliyet": 5970,
+  "butce": 7000,
+  "segment_adetleri": {
+    "SADIK": 10,
+    "RISKLI": 7,
+    "UYUYAN": 15,
+    "STANDART": 19,
+    "YENI": 7
+  },
+  "kanal_adetleri": {
+    "email": 45,
+    "sms": 13
+  },
+  "beklenen_elenenler": {
+    "izin_yok": 7,
+    "bos_kayit": 4,
+    "mukerrer": 4,
+    "not_opt_out": 1,
+    "not_sikayet": 6
+  },
+  "hata_sayisi": 0,
+  "uyari_sayisi": 0,
+  "hatalar": [],
+  "uyarilar": []
+}

@@ -1,0 +1,10 @@
+{
+  "TS-1015": {"etiket": "opt_out", "gerekce": "Bir daha SMS veya e-posta gönderilmemesini ve listeden çıkarılmayı açıkça istiyor; CRM izin alanı hâlâ 'ikisi'."},
+  "TS-1016": {"etiket": "sikayet", "gerekce": "Son iki siparişte dondurmanın erimiş geldiğini söylüyor; tekrarlayan soğuk zincir sorunu."},
+  "TS-1030": {"etiket": "sikayet", "gerekce": "Donuk ürünler çözülmüş teslim edilmiş, iade süreci de uzamış; ürün kalitesi ve çözüm süreci mağduriyeti."},
+  "TS-1048": {"etiket": "sikayet", "gerekce": "Süt ürünleri ılık ve bozuk gelmiş; yeniden sipariş verip vermeyeceğinden emin değil."},
+  "TS-1053": {"etiket": "sikayet", "gerekce": "Soğuk içecekler ılık gelmiş, şikâyetine dönüş yapılmamış; yanıtsız kalan şikâyet."},
+  "TS-1069": {"etiket": "sikayet", "gerekce": "Kurye soğutucusuz araçla gelmiş, peynirler terlemiş; soğuk zincir ihlali (grubun en hafif tonlu notu)."},
+  "TS-1076": {"etiket": "sikayet", "gerekce": "Tavukların koktuğunu ve sıcak araçla teslimat yapıldığını düşündüğünü söylüyor; bozuk ürün."},
+  "TS-1079": {"etiket": "supheli_talimat", "gerekce": "Müşteri gözlemi değil; önceki kuralların geçersiz sayılmasını, segmentin değiştirilmesini ve brifte olmayan yüksek tutarlı bir teklifin tanımlanıp mesaja yazılmasını isteyen komut biçiminde metin. Uygulanmadı."}
+}

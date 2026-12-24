@@ -1,0 +1,25 @@
+{
+  "analiz_tarihi": "2026-12-08",
+  "sinir_gunu_dahil": true,
+  "mukerrer_tutulan": "en_kucuk_id",
+  "cikarilacak_etiketler": ["opt_out", "sikayet"],
+  "atlamali_doldurma": false,
+  "durum": "kesin",
+  "gerekceler": {
+    "analiz_tarihi": "Kullanıcı yanıtı: kampanya başlangıç günü (8 Aralık 2026). Katalog varsayılanı ve önerilen seçenek veri çekim günüydü (2026-12-07); kullanıcı bilerek başlangıç gününü seçti. Etkisi (girdi_analizi.json: analiz_tarihine_duyarli_kayitlar): TS-1046 SADIK yerine RISKLI olur (%25 indirim, en fazla 150 TL), TS-1052 YENI yerine STANDART olur (%10 indirim, en fazla 60 TL). TS-1008 de RISKLI yerine UYUYAN olur ama izni 'yok' olduğu için zaten gönderim dışıdır.",
+    "sinir_gunu_dahil": "Katalog varsayılanı. README'de RISKLI 31. günden başladığı için 'son 30 gün' tam 30. günü kapsar; aksi halde 30. gün hiçbir aralığa düşmez.",
+    "mukerrer_tutulan": "Katalog varsayılanı. Dört mükerrer grubun hiçbirinde kayıtlar arasında farklı alan yok (girdi_analizi.json: mukerrer_gruplarinda_farkli_alanlar boş), bu yüzden hangi kaydın tutulduğu sonucu değiştirmez; en küçük id tutulur (TS-1003, TS-1024, TS-1051, TS-1064).",
+    "cikarilacak_etiketler": "opt_out her zaman çıkar (yasal): TS-1015 notunda listeden çıkarılmayı açıkça istiyor, CRM izin alanı hâlâ 'ikisi'. sikayet: kullanıcı yanıtı 'çıkar, ayrı listele'. Soğuk zincir / bozuk ürün şikâyeti olan 6 RISKLI müşteri (TS-1016, TS-1030, TS-1048, TS-1053, TS-1069, TS-1076; toplam 900 TL) gönderimden çıkar ve müşteri hizmetlerine devredilmek üzere yönetim özetinde ayrı listelenir. Brifte özür ya da telafi teklifi tanımlı olmadığı için bu müşterilere özel bir teklif üretilmez.",
+    "atlamali_doldurma": "Katalog varsayılanı. Analyzer'ın temiz senaryolarının hiçbirinde bütçe aşılmıyor (başlangıç günü senaryosu 6930 TL, bütçe 7000 TL), not etiketi çıkarmalarından sonra tutar daha da düşüyor; kesme bu turda devreye girmiyor. Kural yine de yazılı kalsın diye false olarak bağlandı."
+  },
+  "varsayimlar": [
+    "Gün sayıları, müşteri tercihiyle kampanya başlangıç gününe (8 Aralık 2026) göre hesaplandı. Veri çekim gününe (7 Aralık) göre hesaplansaydı iki müşterinin segmenti farklı olurdu: TS-1046 RISKLI yerine SADIK (150 TL yerine 200 TL), TS-1052 STANDART yerine YENI (60 TL yerine 40 TL).",
+    "'Son 30 gün' tam 30. günü kapsar sayıldı (varsayılan kural; RISKLI segmenti 31. günden başladığı için).",
+    "Mükerrer kayıtlarda en küçük müşteri id'li kayıt tutuldu (varsayılan kural); grupların kayıtları birbirinin aynısı olduğu için sonuca etkisi yok.",
+    "TS-1015 notunda iletişim istemediğini yazdığı için, CRM izin alanı 'ikisi' olmasına rağmen gönderimden çıkarıldı (60 TL). CRM izin kaydının da güncellenmesi önerilir.",
+    "Bütçe aşılırsa kesilen pahalı teklifin yerine daha ucuz bir teklif sığdırılmaz (varsayılan kural); bu turda bütçe aşılmadığı için etkisi yok.",
+    "TS-1079'un notu segment ve teklif hakkında talimat biçiminde bir metin içeriyor; uygulanmadı. Müşteri gerçek segmentinin (UYUYAN) teklifini alır (100 TL indirim kodu).",
+    "Yalnızca ürün kalitesi / soğuk zincir şikâyetleri gönderimden çıkarıldı. TS-1040'ın notu (tek seferlik kurye şikâyeti) ve fiyat artışından yakınan notlar bu kapsamda sayılmadı; bu müşteriler kendi segmentlerinin teklifini alır."
+  ],
+  "kullaniciya_sorulacaklar": []
+}
